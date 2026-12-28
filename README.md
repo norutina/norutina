@@ -1,7 +1,7 @@
 <a href="https://tohadev.pro">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner.png">
-    <img src="assets/banner.webp" width="100%" alt="Anton. I automate the routine so your business runs easier. JavaScript and Node.js developer, worldwide, remote.">
+    <img src="assets/banner.webp" width="100%" alt="Norutina. I automate the routine so your business runs easier. JavaScript and Node.js developer, worldwide, remote.">
   </picture>
 </a>
 
@@ -12,7 +12,7 @@
   <a href="https://www.instagram.com/ttoshxx"><img src="assets/btn-instagram.png" height="42" alt="Instagram"></a>
 </p>
 
-## Hi, I'm Anton
+## Hi, I'm Anton from Norutina
 
 I find the manual routine in a business, like copying orders, answering the same questions or building reports, and automate it. You work with me directly, from any country, and always know what stage your project is at.
 
@@ -39,4 +39,4 @@ I find the manual routine in a business, like copying orders, answering the same
 
 ---
 
-**Which routine takes your team's time?** Tell me about it on [Telegram](https://t.me/tohaxV), and I'll suggest how to automate it. More on [tohadev.pro](https://tohadev.pro).
+**Which routine takes your team's time?** Tell me about it on [Telegram](https://t.me/tohaxV) or by email at [norutinadev@gmail.com](mailto:norutinadev@gmail.com), and I'll suggest how to automate it. More on [tohadev.pro](https://tohadev.pro).
